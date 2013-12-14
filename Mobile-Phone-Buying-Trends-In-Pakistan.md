@@ -14,4 +14,5 @@ These buyers just buy a phone to play games. They are in search of a phone which
 
 3.**Spec conscious buyers**
 These buyers are what one can call the original classy buyer which looks in to all the specifications of the mobile and chooses the one which not only gives good performance but has a great design with it too. 
-# Mobile Phone prices in Pakistan are soaring high but that does not mean you will not be able to find the phone of your choice. Keep your mind free from pre judgements and thoroughly look in to the specifications of the phone over the internet and take time before you invest in your money. You will hopefully find the phone of your choice.
+# Mobile Phone prices in Pakistan 
+Mobile phone prices in Pakistan are soaring high but that does not mean you will not be able to find the phone of your choice. Keep your mind free from pre judgements and thoroughly look in to the specifications of the phone over the internet and take time before you invest in your money. You will hopefully find the phone of your choice.
